@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="KUMITE Scoreboard Mark">
+  <rect width="512" height="512" rx="88" fill="#101216" />
+  <rect x="14" y="14" width="484" height="484" rx="76" fill="none" stroke="#262B35" stroke-width="10" />
+  <!-- Bold angular K stem -->
+  <polygon points="104,96 184,96 184,416 104,416" fill="#F4F6F9" />
+  <!-- Upper AKA vermilion diagonal strike -->
+  <polygon points="204,244 334,96 420,96 278,244" fill="#E6392E" />
+  <!-- Lower AO cobalt diagonal strike -->
+  <polygon points="204,268 278,268 420,416 334,416" fill="#1D6FE8" />
+  <!-- Precision center split accent -->
+  <polygon points="184,248 278,248 278,264 184,264" fill="#101216" />
+</svg>

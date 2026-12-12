@@ -1,0 +1,6 @@
+{
+  "name": "KUMITE Scoreboard",
+  "description": "Local-first karate sparring scoreboard with operator console, synchronized spectator display, single-elimination tournament brackets, and match analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

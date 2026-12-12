@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="KUMITE Scoreboard Maskable Icon">
+  <rect width="512" height="512" fill="#101216" />
+  <!-- All critical artwork strictly inside central 70% safe zone (x: 112..400, y: 112..400) -->
+  <g transform="translate(88, 88) scale(0.65625)">
+    <polygon points="104,96 184,96 184,416 104,416" fill="#F4F6F9" />
+    <polygon points="204,244 334,96 420,96 278,244" fill="#E6392E" />
+    <polygon points="204,268 278,268 420,416 334,416" fill="#1D6FE8" />
+  </g>
+</svg>
