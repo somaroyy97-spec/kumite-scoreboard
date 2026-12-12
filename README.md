@@ -2,6 +2,13 @@
 
 Local-first karate sparring scoreboard with a graphite operator console (`/`), a synchronized near-black spectator display (`/display`), a single-elimination tournament bracket manager, match analytics with CSV export, and full offline PWA support.
 
+## Live Deployment
+
+- **Operator Console:** https://kumite-scoreboard.vercel.app
+- **Spectator Display:** https://kumite-scoreboard.vercel.app/display
+
+> **Second-monitor tip:** Click **Open Display** in the operator navbar to open `/display` on a second monitor or projector connected to the **same device** (in the same browser profile) so live scores and clock updates sync instantly over `BroadcastChannel` and `localStorage`.
+
 ## Local Setup & Scripts
 
 ```bash
